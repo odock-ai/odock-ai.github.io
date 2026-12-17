@@ -1,0 +1,43 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">Deux voies, deux jeux de contrôles</title><desc id="d">Un agent de bureau comme Skydive agit sur les applications via la session ouverte et reste limité par la gestion des postes, l&#x27;identité et les permissions applicatives. Les agents que vous construisez envoient leurs appels de modèle et MCP à travers Odock, qui peut autoriser, suspendre ou refuser chaque appel.</desc><defs><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker><marker id="aD97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D97706"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="a475569" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect width="1200" height="760" fill="#F8FAFC"/>
+<text x="600" y="48" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">Deux voies, deux jeux de contrôles</text>
+<text x="600" y="80" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Une gateway gouverne des appels structurés. Elle ne voit pas les clics à l&#x27;écran.</text>
+<rect x="40" y="110" width="1120" height="260" rx="16" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="64" y="142" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start">Voie 1 : agent de bureau, par exemple Skydive</text>
+<rect x="70" y="170" width="230" height="100" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+<text x="185.0" y="215.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Skydive</text>
+<text x="185.0" y="239.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">voit l&#x27;écran en direct</text>
+<line x1="300" y1="220" x2="458" y2="220" stroke="#D97706" stroke-width="2.5"  marker-end="url(#aD97706)"/>
+<text x="379" y="206" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="middle">clics, touches</text>
+<rect x="460" y="170" width="290" height="100" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+<text x="605.0" y="215.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Session Mac ouverte</text>
+<text x="605.0" y="239.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">messagerie, CRM, navigateur</text>
+<line x1="750" y1="220" x2="868" y2="220" stroke="#D97706" stroke-width="2.5"  marker-end="url(#aD97706)"/>
+<rect x="870" y="170" width="260" height="100" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+<text x="1000.0" y="215.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Application cible</text>
+<text x="1000.0" y="239.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">voit un utilisateur normal</text>
+<text x="600" y="320" fill="#D97706" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Contrôles : gestion des postes, identité, permissions dans l&#x27;application</text>
+<text x="600" y="346" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">Invisible pour une gateway LLM ou MCP</text>
+<rect x="40" y="400" width="1120" height="320" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="64" y="432" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start">Voie 2 : agents et applications que vous construisez</text>
+<rect x="70" y="490" width="230" height="100" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+<text x="185.0" y="535.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Votre agent</text>
+<text x="185.0" y="559.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">une virtual API key</text>
+<line x1="300" y1="540" x2="418" y2="540" stroke="#2563EB" stroke-width="2.5"  marker-end="url(#a2563EB)"/>
+<rect x="420" y="456" width="360" height="168" rx="12" fill="#0F172A" stroke="#2563EB" stroke-width="2.5"/>
+<text x="600.0" y="513.0" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Gateway Odock</text>
+<text x="600.0" y="537.0" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">accès accordés, outils autorisés</text>
+<text x="600.0" y="559.0" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">contrôle des prompts, approbation</text>
+<text x="600.0" y="581.0" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">budgets, usage records</text>
+<line x1="780" y1="500" x2="868" y2="500" stroke="#16A34A" stroke-width="2.5"  marker-end="url(#a16A34A)"/>
+<rect x="870" y="456" width="260" height="76" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+<text x="1000.0" y="489.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Fournisseurs LLM</text>
+<text x="1000.0" y="513.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">modèles approuvés</text>
+<line x1="780" y1="582" x2="868" y2="582" stroke="#16A34A" stroke-width="2.5"  marker-end="url(#a16A34A)"/>
+<rect x="870" y="548" width="260" height="76" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+<text x="1000.0" y="581.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Serveurs MCP</text>
+<text x="1000.0" y="605.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">outils approuvés</text>
+<line x1="600" y1="624" x2="600" y2="654" stroke="#DC2626" stroke-width="2.5"  marker-end="url(#aDC2626)"/>
+<text x="600" y="680" fill="#DC2626" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Refusé avant exécution</text>
+<text x="600" y="704" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">outil, modèle ou budget non approuvé</text>
+</svg>

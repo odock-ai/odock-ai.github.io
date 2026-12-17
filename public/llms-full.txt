@@ -60,6 +60,31 @@ after completion. Every active matching control applies to the request's
 principal. This tutorial proposes separate workload keys, budget-window reviews,
 spending exports, and explicit worker handling for budget and quota rejections.
 
+### OpenAI Skydive Can Operate Your Mac: What It Changes, What It Risks, and What You Can Govern
+URL: https://odock.ai/blog/openai-skydive-security-risks-and-ai-agent-governance/
+Summary: OpenAI launched Skydive on 14 December 2026: ChatGPT sees and operates a
+Mac in real time. Covers inherited access, on-screen prompt injection, data
+leaving the device, and missing enterprise controls. States plainly that no LLM
+or MCP gateway, Odock included, sees Skydive's clicks, and shows what Odock does
+govern for agents teams build: MCP tool rules, approval gates, a tested Flow
+Studio rule refusing computer-control tools, budgets, and usage records.
+
+### The Official MCP Git Server Dropped Its Hardening: Who Owns the Trust Boundary Now?
+URL: https://odock.ai/blog/mcp-git-server-removed-hardening-who-owns-the-trust-boundary/
+Summary: mcp-server-git 2026.12.11 (11 December 2026) treats repositories as
+trusted, six days after a release that fixed 32 advisories. Explains why the
+maintainers chose this, relates it to OAuth flaws in AWS's MCP server and the
+official SDKs, and separates what a gateway enforces (grants, tool rules,
+approval, records) from what needs container isolation.
+
+### GPT-5 Is Gone and GPT-4o Is Next: A Migration Calendar for the Winter 2026 Model Shutdowns
+URL: https://odock.ai/blog/gpt-5-shutdown-gpt-4o-retirement-llm-migration-calendar/
+Summary: Shutdown dates for GPT-5 (11 December 2026), GPT-4o and GPT-4.1 (14 January
+2027), Claude Opus 4.5 (22 January 2027), and the Gemini 2.5 Pro reroute. Compares
+replacement costs, lists API changes that break a rename, explains why default
+failover does not catch a 404, and gives a migration plan using usage records,
+one model record, and budgets.
+
 ### Jev Meets the Gateway: Millisecond AI Decisions with Odock Flow Studio and Plugins
 URL: https://odock.ai/blog/jev-decision-model-with-odock-flow-studio-and-plugins/
 Summary: TypeSafe AI's Jev (September 2026) is a "System One" decision model that

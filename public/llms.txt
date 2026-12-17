@@ -48,6 +48,9 @@ Full documentation: https://docs.odock.ai/docs/getting-started
 
 ## Featured articles
 
+- OpenAI Skydive can operate your Mac, what it changes, what it risks, and what you can govern: https://odock.ai/blog/openai-skydive-security-risks-and-ai-agent-governance/
+- The official MCP Git server dropped its hardening, who owns the trust boundary now: https://odock.ai/blog/mcp-git-server-removed-hardening-who-owns-the-trust-boundary/
+- GPT-5 is gone and GPT-4o is next, a migration calendar for the winter 2026 model shutdowns: https://odock.ai/blog/gpt-5-shutdown-gpt-4o-retirement-llm-migration-calendar/
 - AI Agency Cost Management, Set Client Spend Limits with Odock: https://odock.ai/blog/ai-agency-cost-management-odock/
 - Jev meets the gateway, millisecond AI decisions with Odock Flow Studio and plugins: https://odock.ai/blog/jev-decision-model-with-odock-flow-studio-and-plugins/
 - AI coding agents write 30% more code but ship no more, measure cost per resolved issue at the gateway: https://odock.ai/blog/ai-coding-agents-productivity-paradox-measure-cost-per-resolved-issue/

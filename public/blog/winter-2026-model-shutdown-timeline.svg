@@ -1,0 +1,39 @@
+<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">Winter 2026 model shutdown timeline</title><desc id="d">November 30: Claude Sonnet 4.5 retired. December 1: Gemini 2.5 Pro rerouted to Gemini 3.8 Flash. December 11: GPT-5 family and o3 shut down. January 1: Gemini 3.8 Flash price doubles. January 14: GPT-4o and GPT-4.1 shut down. January 22: Claude Opus 4.5 retired.</desc><defs><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker><marker id="aD97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D97706"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="a475569" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect width="1200" height="560" fill="#F8FAFC"/>
+<text x="600" y="48" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">Winter 2026 model shutdown timeline</text>
+<text x="600" y="80" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" text-anchor="middle">Dates from vendor deprecation and pricing pages, read December 17, 2026</text>
+<line x1="50" y1="290" x2="1150" y2="290" stroke="#475569" stroke-width="4"/>
+<line x1="130" y1="240" x2="130" y2="290" stroke="#DC2626" stroke-width="2.5"/><circle cx="130" cy="290" r="10" fill="#DC2626"/>
+<rect x="20" y="120" width="232" height="120" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+<text x="136.0" y="164.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Nov 30, 2026</text>
+<text x="136.0" y="188.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">Claude Sonnet 4.5</text>
+<text x="136.0" y="210.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">retired, returns 404</text>
+<line x1="318" y1="290" x2="318" y2="340" stroke="#D97706" stroke-width="2.5"/><circle cx="318" cy="290" r="10" fill="#D97706"/>
+<rect x="202.0" y="340" width="232" height="120" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+<text x="318.0" y="384.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Dec 1, 2026</text>
+<text x="318.0" y="408.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">Gemini 2.5 Pro</text>
+<text x="318.0" y="430.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">rerouted to 3.8 Flash</text>
+<line x1="506" y1="240" x2="506" y2="290" stroke="#DC2626" stroke-width="2.5"/><circle cx="506" cy="290" r="10" fill="#DC2626"/>
+<rect x="390.0" y="120" width="232" height="120" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+<text x="506.0" y="164.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Dec 11, 2026</text>
+<text x="506.0" y="188.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">GPT-5 family, o3</text>
+<text x="506.0" y="210.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">shut down</text>
+<line x1="694" y1="290" x2="694" y2="340" stroke="#D97706" stroke-width="2.5"/><circle cx="694" cy="290" r="10" fill="#D97706"/>
+<rect x="578.0" y="340" width="232" height="120" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+<text x="694.0" y="384.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Jan 1, 2027</text>
+<text x="694.0" y="408.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">Gemini 3.8 Flash</text>
+<text x="694.0" y="430.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">price doubles</text>
+<line x1="882" y1="240" x2="882" y2="290" stroke="#DC2626" stroke-width="2.5"/><circle cx="882" cy="290" r="10" fill="#DC2626"/>
+<rect x="766.0" y="120" width="232" height="120" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+<text x="882.0" y="164.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Jan 14, 2027</text>
+<text x="882.0" y="188.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">GPT-4o, GPT-4.1</text>
+<text x="882.0" y="210.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">and minis shut down</text>
+<line x1="1070" y1="290" x2="1070" y2="340" stroke="#DC2626" stroke-width="2.5"/><circle cx="1070" cy="290" r="10" fill="#DC2626"/>
+<rect x="948" y="340" width="232" height="120" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+<text x="1064.0" y="384.0" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Jan 22, 2027</text>
+<text x="1064.0" y="408.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">Claude Opus 4.5</text>
+<text x="1064.0" y="430.0" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="middle">retired, returns 404</text>
+<circle cx="330" cy="515" r="8" fill="#DC2626"/><circle cx="640" cy="515" r="8" fill="#D97706"/>
+<text x="348" y="521" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" text-anchor="start">calls stop working</text>
+<text x="658" y="521" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" text-anchor="start">calls keep working, terms change</text>
+</svg>
